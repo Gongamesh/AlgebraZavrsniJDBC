@@ -7,7 +7,7 @@ public class Upis {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "UpisID")
-    private Long id;
+    private Integer id;
 
     @ManyToOne
     @JoinColumn(name = "IDProgramObrazovanja")
@@ -24,7 +24,7 @@ public class Upis {
         this.polaznik = polaznik;
     }
 
-    public Long getId() {
+    public Integer getId() {
         return this.id;
     }
 

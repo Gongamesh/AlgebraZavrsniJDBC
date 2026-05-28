@@ -10,25 +10,25 @@ public class ProgramObrazovanja {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "ProgramObrazovanjaID")
-    private Long id;
+    private Integer id;
 
-    @Column(name = "Naziv")
+    @Column(name = "Naziv", length = 100)
     private String name;
 
     @Column(name = "CSVET")
-    private Long csvet;
+    private Integer csvet;
 
     @OneToMany(mappedBy = "programObrazovanja")
     private List<Upis> upisi = new ArrayList<>();
 
     public ProgramObrazovanja() {}
 
-    public ProgramObrazovanja(String name, Long csvet) {
+    public ProgramObrazovanja(String name, Integer csvet) {
         this.name = name;
         this.csvet = csvet;
     }
 
-    public Long getId() {
+    public Integer getId() {
         return this.id;
     }
 
@@ -40,11 +40,11 @@ public class ProgramObrazovanja {
         this.name = name;
     }
 
-    public Long getCsvet() {
+    public Integer getCsvet() {
         return csvet;
     }
 
-    public void setCsvet(Long csvet) {
+    public void setCsvet(Integer csvet) {
         this.csvet = csvet;
     }
 

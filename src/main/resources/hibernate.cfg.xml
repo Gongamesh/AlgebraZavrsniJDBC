@@ -7,7 +7,7 @@
         <property name="hibernate.connection.url">jdbc:sqlserver://localhost:50202;databaseName=JavaAdv;encrypt=false;trustServerCertificate=true</property>
         <property name="hibernate.connection.username">sa</property>
         <property name="hibernate.connection.password">SQL</property>
-        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.hbm2ddl.auto">validate</property>
         <property name="hibernate.show_sql">true</property>
         <property name="hibernate.connection.isolation">2</property>
 

@@ -10,12 +10,12 @@ public class Polaznik {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     @Column(name = "IDPolaznik")
-    private Long id;
+    private Integer id;
 
-    @Column(name = "Ime")
+    @Column(name = "Ime", length = 100)
     private String name;
 
-    @Column(name = "Prezime")
+    @Column(name = "Prezime", length = 100)
     private String surname;
 
     @OneToMany(mappedBy = "polaznik")
@@ -28,7 +28,7 @@ public class Polaznik {
         this.surname = surname;
     }
 
-    public Long getId() {
+    public Integer getId() {
         return this.id;
     }
 
